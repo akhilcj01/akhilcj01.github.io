@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Finding obscure medicine from my car to the shelf · Akhil Jagarlamudi</title>
+  <meta name="description" content="Why I built Arrow, a local product finder that guides you to the shelf.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23111111'/%3E%3Ctext x='32' y='46' font-family='Helvetica,Arial,sans-serif' font-size='40' fill='%23FFFFFF' text-anchor='middle'%3EA%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+  <div class="wrap note">
+    <header><a class="back" href="../index.html">← Akhil Jagarlamudi</a></header>
+    <main>
+      <h1>Finding obscure medicine from my car to the shelf</h1>
+      <div class="prose">
+        <p>For two weeks I had to buy a different medicine every day. Each one had some random name, and I didn't know where to find it. Every store also had a different price for it.</p>
+        <p>Every trip meant looking it up on Google and then figuring out how to get there. So I built Arrow. You look up what you need, and it tells you the price, the discount each store has, how far it is, and exactly where to go from your car.</p>
+        <p>Arrow takes voice or text and pulls from Kroger, Best Buy, and OpenStreetMap. It helps you figure out what you need to buy, where it is, and which store has a discount on it or is the closest or easiest to get to. Once you're inside, it walks you to the shelf.</p>
+        <p>Store prices and stock aren't always up to date, so every figure in Arrow is labeled as live, reported, or estimated. That way you know how much to trust it.</p>
+      </div>
+      <div class="shots two">
+          <figure>
+            <button class="zoom" type="button" data-full="../assets/arrow-results.webp" aria-label="Enlarge: Arrow results listing nearby stores for a shopping list with distance, trip time, and price">
+              <img src="../assets/arrow-results.webp" width="780" height="1688" alt="Arrow results listing nearby stores for a shopping list with distance, trip time, and price" loading="lazy">
+            </button>
+            <figcaption>Nearby stores for a shopping list</figcaption>
+          </figure>
+          <figure>
+            <button class="zoom" type="button" data-full="../assets/arrow-map.webp" aria-label="Enlarge: Arrow in-store map with a route to the item and step-by-step directions">
+              <img src="../assets/arrow-map.webp" width="780" height="1688" alt="Arrow in-store map with a route to the item and step-by-step directions" loading="lazy">
+            </button>
+            <figcaption>Directions inside the store</figcaption>
+          </figure>
+      </div>
+    </main>
+    <p class="note-back"><a class="back" href="../index.html">← Akhil Jagarlamudi</a> <a class="back" href="https://github.com/akhilcj01/arrow">GitHub</a></p>
+  </div>
+  <dialog class="lightbox" id="lightbox" aria-label="Enlarged screenshot">
+    <img id="lb-img" alt="">
+  </dialog>
+  <script>
+    (function () {
+      var lb = document.getElementById('lightbox');
+      var img = document.getElementById('lb-img');
+      if (!lb || typeof lb.showModal !== 'function') return;
+      document.querySelectorAll('.zoom').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var inner = btn.querySelector('img');
+          img.src = btn.getAttribute('data-full');
+          img.alt = inner ? inner.alt : '';
+          lb.showModal();
+        });
+      });
+      lb.addEventListener('click', function () { lb.close(); });
+    })();
+  </script>
+</body>
+</html>

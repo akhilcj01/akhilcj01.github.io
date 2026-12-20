@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Building three ways to bet with friends in one app · Akhil Jagarlamudi</title>
+  <meta name="description" content="The product calls behind Famlay, a social betting app for friends.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23111111'/%3E%3Ctext x='32' y='46' font-family='Helvetica,Arial,sans-serif' font-size='40' fill='%23FFFFFF' text-anchor='middle'%3EA%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+  <div class="wrap note">
+    <header><a class="back" href="../index.html">← Akhil Jagarlamudi</a></header>
+    <main>
+      <h1>Building three ways to bet with friends in one app</h1>
+      <div class="prose">
+        <p>Famlay is a social betting app for friends. It's IOUs only, no real money.</p>
+        <p>One of the trickiest calls was which sports to focus on. I picked basketball and football, since those are the ones that interest me the most.</p>
+        <p>The other hard part was deciding how odds should work and how they'd get created, because Famlay does three different things:</p>
+        <ol>
+          <li>Bet on anything with your friends. It can be a TV show, or a video game you're playing against each other. There's an active ledger that shows who's winning and who's losing.</li>
+          <li>See which sportsbooks have the best odds for a bet or a parlay.</li>
+          <li>Fam, an AI friend who knows ball. Fam helps you build parlays with better prompts and team context.</li>
+        </ol>
+        <p>I built all three into the same app.</p>
+      </div>
+      <div class="shots three">
+          <figure>
+            <button class="zoom" type="button" data-full="../assets/famlay-start-line.webp" aria-label="Enlarge: Famlay home screen where you type or say a bet">
+              <img src="../assets/famlay-start-line.webp" width="780" height="1688" alt="Famlay home screen where you type or say a bet" loading="lazy">
+            </button>
+            <figcaption>Start a bet in one line</figcaption>
+          </figure>
+          <figure>
+            <button class="zoom" type="button" data-full="../assets/famlay-share.webp" aria-label="Enlarge: Famlay share sheet with odds for a pickup basketball bet between two friends">
+              <img src="../assets/famlay-share.webp" width="780" height="1688" alt="Famlay share sheet with odds for a pickup basketball bet between two friends" loading="lazy">
+            </button>
+            <figcaption>Odds set, ready to share</figcaption>
+          </figure>
+          <figure>
+            <button class="zoom" type="button" data-full="../assets/famlay-rivalry.webp" aria-label="Enlarge: Famlay rivalry screen with a head-to-head record and open IOUs">
+              <img src="../assets/famlay-rivalry.webp" width="780" height="1688" alt="Famlay rivalry screen with a head-to-head record and open IOUs" loading="lazy">
+            </button>
+            <figcaption>Rivalry and open IOUs</figcaption>
+          </figure>
+      </div>
+      <p class="caption">Shown in-app as Callit.</p>
+    </main>
+    <p class="note-back"><a class="back" href="../index.html">← Akhil Jagarlamudi</a> <a class="back" href="https://github.com/akhilcj01/famlay">GitHub</a></p>
+  </div>
+  <dialog class="lightbox" id="lightbox" aria-label="Enlarged screenshot">
+    <img id="lb-img" alt="">
+  </dialog>
+  <script>
+    (function () {
+      var lb = document.getElementById('lightbox');
+      var img = document.getElementById('lb-img');
+      if (!lb || typeof lb.showModal !== 'function') return;
+      document.querySelectorAll('.zoom').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var inner = btn.querySelector('img');
+          img.src = btn.getAttribute('data-full');
+          img.alt = inner ? inner.alt : '';
+          lb.showModal();
+        });
+      });
+      lb.addEventListener('click', function () { lb.close(); });
+    })();
+  </script>
+</body>
+</html>
