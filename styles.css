@@ -204,7 +204,7 @@ h1 em,
 
 .nowrap { white-space: nowrap; }
 
-h1 .nowrap { margin-right: 0.18em; }
+.home h1 .nowrap { margin-right: 0.18em; }
 
 h2 { font-size: 1.45rem; }
 h3 { font-size: 1.2rem; }
