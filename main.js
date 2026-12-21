@@ -68,11 +68,18 @@
     });
   }
 
-  var progress = document.querySelector(".read-progress span");
-  if (progress) {
+  var progressBar = document.querySelector(".read-progress");
+  var progress = progressBar && progressBar.querySelector("span");
+  if (progressBar && progress) {
     var updateProgress = function () {
+      var y = window.scrollY || window.pageYOffset || 0;
       var max = document.documentElement.scrollHeight - window.innerHeight;
-      progress.style.width = (max > 0 ? (window.scrollY / max) * 100 : 0) + "%";
+      var pct = 0;
+      if (y > 0 && max > 0) pct = Math.min(100, (y / max) * 100);
+      var active = y > 0 && pct > 0;
+      progress.style.width = (active ? pct : 0) + "%";
+      progressBar.classList.toggle("is-active", active);
+      progressBar.style.opacity = active ? "1" : "0";
     };
     updateProgress();
     window.addEventListener("scroll", updateProgress, { passive: true });

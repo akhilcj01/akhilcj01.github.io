@@ -64,16 +64,20 @@ button:focus-visible {
 }
 
 .skip {
-  position: absolute;
+  position: fixed;
   left: 12px;
-  top: -40px;
+  top: 12px;
+  transform: translateY(calc(-100% - 24px));
   background: var(--ink);
   color: #fff;
   padding: 8px 12px;
   z-index: 40;
 }
 
-.skip:focus { top: 12px; }
+.skip:focus,
+.skip:focus-visible {
+  transform: none;
+}
 
 .shell {
   width: min(var(--max), calc(100% - 40px));
@@ -86,13 +90,18 @@ button:focus-visible {
   height: 2px;
   z-index: 30;
   pointer-events: none;
+  opacity: 0;
+  transition: opacity 0.2s ease;
 }
+
+.read-progress.is-active { opacity: 1; }
 
 .read-progress span {
   display: block;
   height: 100%;
   width: 0;
   background: var(--ink);
+  transition: width 0.12s linear;
 }
 
 .site-header {
@@ -625,6 +634,16 @@ h3 { font-size: 1.2rem; }
 
 .about-copy p { color: var(--muted); margin: 0 0 16px; }
 .about-copy h2 { margin: 36px 0 12px; font-size: 1.25rem; }
+.about-copy a {
+  color: var(--ink);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  text-decoration-color: #d9d0c3;
+}
+.about-copy a:hover { text-decoration-color: var(--ink); }
+.about-band .callout { margin: 16px 0 0; }
+.about-copy .callout .flow-line,
+.about-copy .callout .stat-row { color: var(--ink); }
 
 .callout {
   margin: 24px 0;
@@ -633,6 +652,80 @@ h3 { font-size: 1.2rem; }
 }
 
 .callout p { margin: 6px 0 0; }
+
+.callout .flow-line,
+.flow-line {
+  color: var(--ink);
+  font-size: 1.02rem;
+  line-height: 1.45;
+}
+
+.stat-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 0;
+  color: var(--ink);
+  font-size: 0.98rem;
+  line-height: 1.45;
+}
+
+.stat-row span + span::before {
+  content: "·";
+  margin: 0 10px;
+  color: var(--faint);
+}
+
+.flow-visual {
+  margin: 20px 0 8px;
+  padding: 4px 0 4px 16px;
+  border-left: 1px solid var(--line);
+}
+
+.flow-visual .eyebrow { margin-bottom: 10px; }
+
+.flow-track,
+.case-section .flow-track {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 8px 0;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.flow-track li,
+.case-section .flow-track li {
+  display: inline-flex;
+  align-items: baseline;
+  margin: 0;
+  color: var(--ink);
+  font-size: 0.98rem;
+  line-height: 1.45;
+}
+
+.flow-track li + li::before {
+  content: "→";
+  margin: 0 10px;
+  color: var(--faint);
+}
+
+.compare-strip {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px;
+  margin: 20px 0 8px;
+  padding: 4px 0 4px 16px;
+  border-left: 1px solid var(--line);
+}
+
+.compare-strip p { margin: 6px 0 0; color: var(--ink); }
+
+.outcome-strip {
+  margin: 18px 0 8px;
+  padding: 4px 0 4px 16px;
+  border-left: 1px solid var(--line);
+}
 
 .principles { display: grid; gap: 16px; margin-top: 8px; }
 .principles p { margin: 0; }
@@ -1119,6 +1212,7 @@ html.intro-play.is-ready .portrait-card.hero-item { transition-delay: 0.22s; }
   .project-list .project-row:not(.featured) .project-art { max-width: none; }
   .scope-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .shots.three, .shots.two { grid-template-columns: 1fr 1fr; }
+  .compare-strip { grid-template-columns: 1fr; }
 
   .nav-toggle { display: inline-flex; }
 
@@ -1143,6 +1237,21 @@ html.intro-play.is-ready .portrait-card.hero-item { transition-delay: 0.22s; }
   .case-pager .next { text-align: left; align-items: flex-start; }
 }
 
+@media (max-width: 700px) {
+  .flow-track,
+  .case-section .flow-track {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 6px;
+  }
+  .flow-track li + li::before,
+  .case-section .flow-track li + li::before {
+    margin: 0 8px 0 0;
+  }
+  .stat-row { flex-direction: column; align-items: flex-start; gap: 4px; }
+  .stat-row span + span::before { display: none; }
+}
+
 @media (max-width: 560px) {
   .shell { width: min(var(--max), calc(100% - 28px)); }
   .scope-grid, .shots.three { grid-template-columns: 1fr; }
@@ -1157,6 +1266,8 @@ html.intro-play.is-ready .portrait-card.hero-item { transition-delay: 0.22s; }
 
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
+  .read-progress,
+  .read-progress span { transition: none; }
   .avail-dot,
   .project-art img,
   .case-art img,
