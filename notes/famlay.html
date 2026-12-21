@@ -3,69 +3,105 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Building three ways to bet with friends in one app · Akhil Jagarlamudi</title>
-  <meta name="description" content="The product calls behind Famlay, a social betting app for friends.">
+  <title>Famlay · Akhil Jagarlamudi</title>
+  <meta name="description" content="The product calls behind Famlay, a social betting app for friends with IOUs only and no real money.">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23111111'/%3E%3Ctext x='32' y='46' font-family='Helvetica,Arial,sans-serif' font-size='40' fill='%23FFFFFF' text-anchor='middle'%3EA%3C/text%3E%3C/svg%3E">
   <link rel="stylesheet" href="../styles.css">
 </head>
 <body>
-  <div class="wrap note">
-    <header><a class="back" href="../index.html">← Akhil Jagarlamudi</a></header>
-    <main>
-      <h1>Building three ways to bet with friends in one app</h1>
-      <div class="prose">
-        <p>Famlay is a social betting app for friends. It's IOUs only, no real money.</p>
-        <p>One of the trickiest calls was which sports to focus on. I picked basketball and football, since those are the ones that interest me the most.</p>
-        <p>The other hard part was deciding how odds should work and how they'd get created, because Famlay does three different things:</p>
-        <ol>
-          <li>Bet on anything with your friends. It can be a TV show, or a video game you're playing against each other. There's an active ledger that shows who's winning and who's losing.</li>
-          <li>See which sportsbooks have the best odds for a bet or a parlay.</li>
-          <li>Fam, an AI friend who knows ball. Fam helps you build parlays with better prompts and team context.</li>
-        </ol>
-        <p>I built all three into the same app.</p>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="brand" href="../index.html">Akhil Jagarlamudi</a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+      <nav id="site-nav" class="site-nav" aria-label="Primary">
+        <a href="../index.html">Home</a>
+        <a href="../index.html#work">Work</a>
+        <a href="../index.html#projects">Projects</a>
+        <a href="../Akhil_Jagarlamudi_Resume.pdf">Resume PDF</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="shell">
+    <section class="case-hero">
+      <p class="eyebrow hero-item">Case study · Solo builder</p>
+      <h1 class="hero-item">Three ways to bet with friends, in one app</h1>
+      <p class="case-meta hero-item">Famlay · IOUs only, no real money</p>
+      <p class="lede hero-item">Famlay lets friends set a line, keep a ledger, compare sportsbook odds, and ask Fam for help building a parlay.</p>
+    </section>
+
+    <div class="shots three reveal">
+      <figure>
+        <button class="zoom" type="button" data-full="../assets/famlay-start-line.webp" aria-label="Enlarge Famlay home screen">
+          <img src="../assets/famlay-start-line.webp" width="780" height="1688" alt="Famlay home screen where you type or say a bet" loading="lazy">
+        </button>
+        <figcaption>Start a bet in one line</figcaption>
+      </figure>
+      <figure>
+        <button class="zoom" type="button" data-full="../assets/famlay-share.webp" aria-label="Enlarge Famlay share sheet">
+          <img src="../assets/famlay-share.webp" width="780" height="1688" alt="Famlay share sheet with odds for a pickup basketball bet between two friends" loading="lazy">
+        </button>
+        <figcaption>Odds set, ready to share</figcaption>
+      </figure>
+      <figure>
+        <button class="zoom" type="button" data-full="../assets/famlay-rivalry.webp" aria-label="Enlarge Famlay rivalry screen">
+          <img src="../assets/famlay-rivalry.webp" width="780" height="1688" alt="Famlay rivalry screen with a head to head record and open IOUs" loading="lazy">
+        </button>
+        <figcaption>Rivalry and open IOUs</figcaption>
+      </figure>
+    </div>
+    <p class="caption">Shown in the app as Callit.</p>
+
+    <section class="case-section reveal">
+      <h2>Problem</h2>
+      <p>Friends already bet on games, shows, and dares, then lose track of who owes whom. Sportsbook odds sit in a different place, and building a parlay takes more context than a group chat usually has. I wanted one app that could hold the social bet and the sports context without turning it into real money gambling.</p>
+    </section>
+
+    <section class="case-section reveal">
+      <h2>Solution</h2>
+      <p>Famlay is a social betting app for friends. You describe a bet in one line, the app sets odds, and an IOU ledger tracks who owes whom. You can also see which sportsbooks have the best odds, and Fam, an AI friend who knows ball, helps build parlays with better prompts and team context.</p>
+    </section>
+
+    <section class="case-section reveal">
+      <h2>Key product decisions</h2>
+      <ul>
+        <li>Keep it IOUs only. No real money.</li>
+        <li>Focus sports on basketball and football, the two I follow most closely.</li>
+        <li>Support three jobs in one app: bet on anything with friends, compare sportsbook odds, and get parlay help from Fam.</li>
+        <li>Make the first action simple. Type or say the disagreement, then share a link so a friend can pick a side.</li>
+      </ul>
+    </section>
+
+    <section class="case-section reveal">
+      <h2>Outcome</h2>
+      <p>I built Famlay end to end. The shipped app covers the ledger, odds comparison, and Fam in one place, with a share flow for pickup games and other bets between friends.</p>
+      <p class="card-links">
+        <a href="https://github.com/akhilcj01/famlay">GitHub</a>
+        <a href="../index.html#projects">Back to projects</a>
+      </p>
+    </section>
+
+    <p class="case-nav">
+      <a class="text-link" href="fractalshare.html">Previous: Faye</a>
+      <a class="text-link" href="arrow.html">Next: Arrow</a>
+    </p>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell footer-inner">
+      <p>Akhil Jagarlamudi</p>
+      <div class="footer-links">
+        <a href="mailto:akhilcj@gmail.com">Email</a>
+        <a href="https://www.linkedin.com/in/akhiljag/">LinkedIn</a>
+        <a href="../Akhil_Jagarlamudi_Resume.pdf">Resume PDF</a>
       </div>
-      <div class="shots three">
-          <figure>
-            <button class="zoom" type="button" data-full="../assets/famlay-start-line.webp" aria-label="Enlarge: Famlay home screen where you type or say a bet">
-              <img src="../assets/famlay-start-line.webp" width="780" height="1688" alt="Famlay home screen where you type or say a bet" loading="lazy">
-            </button>
-            <figcaption>Start a bet in one line</figcaption>
-          </figure>
-          <figure>
-            <button class="zoom" type="button" data-full="../assets/famlay-share.webp" aria-label="Enlarge: Famlay share sheet with odds for a pickup basketball bet between two friends">
-              <img src="../assets/famlay-share.webp" width="780" height="1688" alt="Famlay share sheet with odds for a pickup basketball bet between two friends" loading="lazy">
-            </button>
-            <figcaption>Odds set, ready to share</figcaption>
-          </figure>
-          <figure>
-            <button class="zoom" type="button" data-full="../assets/famlay-rivalry.webp" aria-label="Enlarge: Famlay rivalry screen with a head-to-head record and open IOUs">
-              <img src="../assets/famlay-rivalry.webp" width="780" height="1688" alt="Famlay rivalry screen with a head-to-head record and open IOUs" loading="lazy">
-            </button>
-            <figcaption>Rivalry and open IOUs</figcaption>
-          </figure>
-      </div>
-      <p class="caption">Shown in-app as Callit.</p>
-    </main>
-    <p class="note-back"><a class="back" href="../index.html">← Akhil Jagarlamudi</a> <a class="back" href="https://github.com/akhilcj01/famlay">GitHub</a></p>
-  </div>
+    </div>
+  </footer>
+
   <dialog class="lightbox" id="lightbox" aria-label="Enlarged screenshot">
     <img id="lb-img" alt="">
   </dialog>
-  <script>
-    (function () {
-      var lb = document.getElementById('lightbox');
-      var img = document.getElementById('lb-img');
-      if (!lb || typeof lb.showModal !== 'function') return;
-      document.querySelectorAll('.zoom').forEach(function (btn) {
-        btn.addEventListener('click', function () {
-          var inner = btn.querySelector('img');
-          img.src = btn.getAttribute('data-full');
-          img.alt = inner ? inner.alt : '';
-          lb.showModal();
-        });
-      });
-      lb.addEventListener('click', function () { lb.close(); });
-    })();
-  </script>
+  <script src="../main.js"></script>
 </body>
 </html>
