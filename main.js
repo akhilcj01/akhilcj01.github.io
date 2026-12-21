@@ -50,7 +50,7 @@
   }
 
   if (!reduceMotion) {
-    document.querySelectorAll(".project-row, .work-item, .case-art").forEach(function (row) {
+    document.querySelectorAll(".project-row, .work-item, .build-card, .case-art").forEach(function (row) {
       var art = row.querySelector(".project-art img, img");
       row.addEventListener("pointermove", function (event) {
         if (!art) return;

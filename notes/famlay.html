@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Famlay · Akhil Jagarlamudi</title>
-  <meta name="description" content="The product calls behind Famlay, a social betting app for friends with IOUs only and no real money.">
+  <meta name="description" content="How I designed and built Famlay end to end: a social betting app for friends with IOUs only and no real money.">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%230f172a'/%3E%3Ctext x='32' y='46' font-family='Helvetica,Arial,sans-serif' font-size='40' fill='%23FFFFFF' text-anchor='middle'%3EA%3C/text%3E%3C/svg%3E">
   <link rel="stylesheet" href="../styles.css">
 </head>
@@ -29,7 +29,12 @@
     <section class="case-hero">
       <p class="kicker hero-item">Case study · Famlay</p>
       <h1 class="hero-item">Make a wager with friends without building a <em>sportsbook</em></h1>
-      <p class="lede hero-item">Famlay lets friends set a line, keep an IOU ledger, compare sportsbook odds, and ask Fam for help building a parlay.</p>
+      <p class="lede hero-item">Friends already make casual bets. The record dies in a group chat. I designed and built Famlay end to end so friends can set a one line wager, keep an IOU ledger, and compare sportsbook odds, with no real money.</p>
+      <div class="scan-brief hero-item">
+        <p><span>Problem</span> Casual bets already happen. Who owes whom lives in chat, and sportsbook tools add the wrong kind of complexity.</p>
+        <p><span>Product call</span> IOUs only, a one line start, and sports context limited to basketball and football.</p>
+        <p><span>Outcome</span> A working app covering the one line start, ledger, odds comparison, and share flow.</p>
+      </div>
       <div class="pill-row hero-item">
         <a class="pill" href="https://github.com/akhilcj01/famlay">GitHub <span class="arrow" aria-hidden="true">→</span></a>
       </div>
@@ -38,9 +43,9 @@
       </figure>
       <div class="scope-grid reveal-stagger">
         <article class="scope-card reveal"><span>Role</span><strong>Creator and Product Builder</strong></article>
-        <article class="scope-card reveal"><span>Scope</span><strong>Designed and built end to end</strong></article>
+        <article class="scope-card reveal"><span>Owned</span><strong>Product, design, and build</strong></article>
         <article class="scope-card reveal"><span>Platform</span><strong>Next.js app, shown as Callit</strong></article>
-        <article class="scope-card reveal"><span>Key focus</span><strong>IOUs only, no real money</strong></article>
+        <article class="scope-card reveal"><span>Constraint</span><strong>IOUs only, no real money</strong></article>
       </div>
     </section>
 
@@ -62,16 +67,16 @@
         <section class="case-section reveal" id="context">
           <h2>Context</h2>
           <p>Friends already bet on games, shows, pickup basketball, and dares. The social part is easy. The record is not. Who owes whom lives in a group chat, sportsbook odds live somewhere else, and building a parlay takes more context than the chat usually has.</p>
-          <p>Famlay is a custom betting-with-friends app. It is IOUs only. The product problem was making those casual wagers fun and frictionless without importing sportsbook complexity or real money.</p>
+          <p>Famlay is a custom betting with friends app. It is IOUs only. The product problem was making those casual wagers fun and frictionless without importing sportsbook complexity or real money.</p>
         </section>
         <section class="case-section reveal" id="problem">
           <h2>Problem</h2>
           <p>A friendly bet dies in the details. Someone has to write the line, someone has to remember it, and later someone has to argue about what was actually agreed. Sports context sits in other apps. The fun part, calling the shot, gets buried under bookkeeping.</p>
-          <p>A real-money product would have solved a different problem and created a worse one. The job was a social ledger, not a cashier.</p>
+          <p>A real money product would have solved a different problem and created a worse one. The job was a social ledger, not a cashier.</p>
         </section>
         <section class="case-section reveal" id="role">
           <h2>My role</h2>
-          <p>I designed and built Famlay end to end. That included the product shape, the first action, the odds flow, the ledger, and the screens. I also chose the constraints: no real money, a one-line start, and three jobs in one app instead of three separate tools.</p>
+          <p>I designed and built Famlay end to end. I owned the product shape, the first action, the odds flow, the ledger, and the screens. I also chose the constraints: no real money, a one line start, and three jobs in one app instead of three separate tools.</p>
         </section>
         <section class="case-section reveal" id="found">
           <h2>What we found</h2>
@@ -125,13 +130,14 @@
           </div>
         </section>
         <section class="case-section reveal" id="decisions">
-          <h2>Key decisions and trade-offs</h2>
+          <h2>Key decisions and trade offs</h2>
+          <p>The product call was the constraint. Real money, sports only markets, or every sport on day one would have turned a social ledger into a sportsbook.</p>
           <div class="tradeoffs">
             <article class="tradeoff is-open">
               <button type="button" aria-expanded="true"><strong>Real money, or IOUs only?</strong><span class="chev" aria-hidden="true">+</span></button>
               <div class="trade-body">
                 <div class="trade-cols">
-                  <div><p class="eyebrow">Option A</p><p>Build a real-money product with deposits, payouts, and sportsbook rules.</p></div>
+                  <div><p class="eyebrow">Option A</p><p>Build a real money product with deposits, payouts, and sportsbook rules.</p></div>
                   <div class="chosen"><p class="eyebrow">Option B, chosen</p><p>Keep every stake as an IOU between friends.</p></div>
                 </div>
                 <p>The social bet was the job. Real money would have changed the product, the risk, and the reason to open the app.</p>
@@ -161,7 +167,7 @@
         </section>
         <section class="case-section reveal" id="outcome">
           <h2>Outcome and current state</h2>
-          <p>Famlay is a working app I built end to end. The shipped product covers the one-line start, the IOU ledger, odds comparison, and Fam in one place, with a share flow for pickup games and other bets between friends.</p>
+          <p>Famlay is a working app I designed and built end to end. The shipped product covers the one line start, the IOU ledger, odds comparison, and Fam in one place, with a share flow for pickup games and other bets between friends.</p>
           <div class="pill-row">
             <a class="pill" href="https://github.com/akhilcj01/famlay">GitHub <span class="arrow" aria-hidden="true">→</span></a>
             <a class="pill" href="../work.html">All case studies <span class="arrow" aria-hidden="true">→</span></a>
@@ -172,7 +178,7 @@
           <div class="learn-grid">
             <article class="learn-card"><p>A social product should start where the group already is: one sentence, then a share link.</p></article>
             <article class="learn-card"><p>The ledger is what makes a casual bet feel real without turning it into a sportsbook.</p></article>
-            <article class="learn-card"><p>Constraints can be the product. IOUs only kept Famlay fun and out of real-money complexity.</p></article>
+            <article class="learn-card"><p>Constraints can be the product. IOUs only kept Famlay fun and out of real money complexity.</p></article>
           </div>
         </section>
       </div>
