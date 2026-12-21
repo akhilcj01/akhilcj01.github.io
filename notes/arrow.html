@@ -29,7 +29,7 @@
     <section class="case-hero">
       <p class="kicker hero-item">Case study · Arrow</p>
       <h1 class="hero-item">Find the right item, from the car to the <em>shelf</em></h1>
-      <p class="lede hero-item">After two weeks of buying a different medicine every day, the real job was clear: which nearby store has it, what the trip costs, and where it sits once you walk in. I designed and built Arrow end to end to compare stores, then guide the last stretch to the shelf.</p>
+      <p class="lede hero-item">After two weeks of buying a different medicine every day, I designed and built Arrow to compare nearby stores, then guide the last stretch to the shelf.</p>
       <div class="scan-brief hero-item">
         <p><span>Problem</span> Search can name a product. It rarely answers which nearby store has it, what the trip costs, and where the item is inside.</p>
         <p><span>Product call</span> Rank the total trip, not shelf price alone. Continue directions from the car to the shelf, and label every figure.</p>
@@ -66,31 +66,43 @@
       <div class="case-main">
         <section class="case-section reveal" id="context">
           <h2>Context</h2>
-          <p>Local shopping looks simple until the item is obscure. Search can tell you a product exists. It is worse at answering the actual question: which nearby store has it, what will the trip really cost, and where is it once you walk in.</p>
-          <p>Arrow is a local product finder for use inside the store. I built it after two weeks of buying a different medicine every day and getting frustrated that I did not know which nearby store had what I needed at the best total cost.</p>
+          <p>Search can name a product. It rarely says which nearby store has it, what the trip costs, and where it sits inside.</p>
+          <div class="callout">
+            <p class="eyebrow">Origin</p>
+            <p>Two weeks of buying a different medicine every day, without knowing which nearby store had it at the best total cost.</p>
+          </div>
         </section>
         <section class="case-section reveal" id="problem">
           <h2>Problem</h2>
-          <p>Each medicine had a random name. I did not know where to find it. Every store also had a different price. Each trip meant looking it up, figuring out how to get there, and then hunting the aisle.</p>
-          <p>Price alone was not enough. A cheaper shelf can still be the worse trip if the store is slower to reach, or if the item is hard to find once you are inside.</p>
+          <p>Each medicine had a random name, a different store, and a different price. Each trip meant looking it up, getting there, then hunting the aisle.</p>
+          <p>A cheaper shelf can still be the worse trip if the store is slower to reach, or if the item is hard to find inside.</p>
         </section>
         <section class="case-section reveal" id="role">
           <h2>My role</h2>
-          <p>I designed and built Arrow end to end. The product came from my own failed shopping loop, so the first user was me. I owned the comparison model, the trust labels, the directions inside the store, and the voice and text start.</p>
+          <p>I designed and built Arrow end to end. The first user was me.</p>
+          <p>I owned the comparison model, the trust labels, the directions inside the store, and the voice and text start.</p>
         </section>
         <section class="case-section reveal" id="found">
           <h2>What we found</h2>
           <p>The discovery was firsthand friction, repeated every day for two weeks.</p>
           <ul class="insight-list">
-            <li><strong>The hard question is which store, not what to buy.</strong> Once the item is known, the remaining work is the trip.</li>
-            <li><strong>Total cost includes time.</strong> Price, discounts, and trip time all change which store is actually best.</li>
-            <li><strong>The last stretch is inside the store.</strong> Getting to the parking lot is not the same as finding the shelf.</li>
-            <li><strong>Store data is uneven.</strong> Prices and stock are not always current, so a number without a trust label is easy to trust too much.</li>
+            <li><strong>The hard question is which store.</strong> Once the item is known, the remaining work is the trip.</li>
+            <li><strong>Total cost includes time.</strong> Price, discounts, and trip time all change which store is best.</li>
+            <li><strong>The last stretch is inside the store.</strong> The parking lot is not the shelf.</li>
+            <li><strong>Store data is uneven.</strong> A number without a trust label is easy to trust too much.</li>
           </ul>
         </section>
         <section class="case-section reveal" id="built">
           <h2>What we built</h2>
-          <p>Arrow takes voice or text and pulls from Kroger, Best Buy, and OpenStreetMap. It compares nearby stores by price, discounts, and trip time, then gives shelf directions inside the store. Every figure is labeled live, reported, or estimated.</p>
+          <p>Arrow takes voice or text and pulls from Kroger, Best Buy, and OpenStreetMap. Every figure is labeled live, reported, or estimated.</p>
+          <div class="flow-visual">
+            <p class="eyebrow">User flow</p>
+            <ol class="flow-track">
+              <li>Voice or text search</li>
+              <li>Compare price, discounts &amp; trip time</li>
+              <li>In-store aisle &amp; shelf directions</li>
+            </ol>
+          </div>
           <div class="shots two">
             <figure>
               <button class="zoom" type="button" data-full="../assets/arrow-results.webp" aria-label="Enlarge Arrow store results">
@@ -124,7 +136,7 @@
         </section>
         <section class="case-section reveal" id="decisions">
           <h2>Key decisions and trade offs</h2>
-          <p>The product call was the finish line. Cheapest price, parking lot directions, or unlabeled numbers would have left the original trip unfinished.</p>
+          <p>The product call was the finish line: total trip, aisle directions, and labeled numbers.</p>
           <div class="tradeoffs">
             <article class="tradeoff is-open">
               <button type="button" aria-expanded="true"><strong>Cheapest price, or best total trip?</strong><span class="chev" aria-hidden="true">+</span></button>
@@ -160,7 +172,11 @@
         </section>
         <section class="case-section reveal" id="outcome">
           <h2>Outcome and current state</h2>
-          <p>Arrow is a working local finder I designed and built end to end. You can search a list, see which nearby stores have the items, and follow directions from the door to the shelf, with a clear label on how much to trust each number.</p>
+          <p>Arrow is a working local finder I designed and built end to end.</p>
+          <div class="outcome-strip">
+            <p class="eyebrow">Shipped</p>
+            <p class="stat-row"><span>Voice or text search</span><span>Price, trip time, and shelf directions</span><span>Live, reported, or estimated labels</span></p>
+          </div>
           <div class="pill-row">
             <a class="pill" href="https://github.com/akhilcj01/arrow">GitHub <span class="arrow" aria-hidden="true">→</span></a>
             <a class="pill" href="../work.html">All case studies <span class="arrow" aria-hidden="true">→</span></a>
@@ -170,8 +186,8 @@
           <h2>Learnings</h2>
           <div class="learn-grid">
             <article class="learn-card"><p>A personal frustration can be a complete product brief if you write down every failed step.</p></article>
-            <article class="learn-card"><p>Local search is a trip problem. Price, time, and the walk inside the store belong in the same comparison.</p></article>
-            <article class="learn-card"><p>Trust labels are a feature. People make better store choices when they know which numbers are live.</p></article>
+            <article class="learn-card"><p>Local search is a trip problem. Price, time, and the walk inside belong in the same comparison.</p></article>
+            <article class="learn-card"><p>Trust labels are a feature. People choose better when they know which numbers are live.</p></article>
           </div>
         </section>
       </div>
