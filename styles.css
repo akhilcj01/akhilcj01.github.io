@@ -239,8 +239,7 @@ h3 { font-size: 1.2rem; }
 }
 
 .proof-strip li {
-  display: inline-flex;
-  align-items: baseline;
+  display: inline;
 }
 
 .proof-strip li + li::before {
@@ -1114,6 +1113,12 @@ html.intro-play.is-ready .portrait-card.hero-item { transition-delay: 0.22s; }
   .shell { width: min(var(--max), calc(100% - 28px)); }
   .scope-grid, .shots.three { grid-template-columns: 1fr; }
   h1 { font-size: 2.1rem; }
+  .proof-strip {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 6px;
+  }
+  .proof-strip li + li::before { display: none; }
 }
 
 @media (prefers-reduced-motion: reduce) {
