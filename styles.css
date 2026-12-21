@@ -565,6 +565,51 @@ dialog.lightbox[open] img.is-ready {
 .hero-copy .hero-item:nth-child(4) { transition-delay: 0.28s; }
 .portrait-card.hero-item { transition-delay: 0.18s; }
 
+@media (min-width: 861px) {
+  :root { --max: 1600px; }
+
+  .shell {
+    width: min(var(--max), calc(100% - 48px));
+  }
+
+  .header-inner { min-height: 60px; }
+
+  .hero {
+    gap: 40px;
+    padding: 36px 0 18px;
+  }
+
+  .section { padding: 30px 0 4px; }
+
+  .section-head { margin-bottom: 14px; }
+
+  .feature-body { padding: 20px 22px; }
+
+  .work-card,
+  .plain-card,
+  .note-card { padding: 18px; }
+
+  .project-card {
+    gap: 18px;
+    padding: 18px;
+  }
+
+  .case-hero { padding: 28px 0 4px; }
+
+  .case-metrics { margin: 16px 0 4px; }
+
+  .case-section { padding: 18px 0; }
+
+  .shots.one { grid-template-columns: 1fr; }
+
+  .case-nav { padding: 18px 0 4px; }
+
+  .site-footer {
+    margin-top: 28px;
+    padding: 16px 0 28px;
+  }
+}
+
 @media (max-width: 860px) {
   .hero,
   .feature-card,
