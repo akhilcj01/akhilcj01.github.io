@@ -58,7 +58,7 @@
         var x = (event.clientX - rect.left) / rect.width - 0.5;
         var y = (event.clientY - rect.top) / rect.height - 0.5;
         art.style.animationPlayState = "paused";
-        art.style.transform = "translateY(-8px) rotateX(" + (-y * 6) + "deg) rotateY(" + (x * 8) + "deg)";
+        art.style.transform = "translateY(-6px) scale(1.02) rotateX(" + (-y * 4) + "deg) rotateY(" + (x * 5) + "deg)";
       });
       row.addEventListener("pointerleave", function () {
         if (!art) return;

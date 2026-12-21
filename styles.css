@@ -27,7 +27,7 @@
   --bg: #fdfbf7;
   --paper: #fdfbf7;
   --soft: #faf7f2;
-  --cream: #fcf7ee;
+  --cream: #fbf8f3;
   --max: 1120px;
   --header: 68px;
   --sans: "Plus Jakarta Sans", "Segoe UI", sans-serif;
@@ -195,7 +195,12 @@ h1 em,
   font-style: italic;
   font-weight: 400;
   letter-spacing: -0.03em;
+  display: inline-block;
+  padding-right: 0.1em;
+  margin-right: 0.02em;
 }
+
+.nowrap { white-space: nowrap; }
 
 h2 { font-size: 1.45rem; }
 h3 { font-size: 1.2rem; }
@@ -417,19 +422,19 @@ h3 { font-size: 1.2rem; }
   transform: translateY(0) rotateX(0) rotateY(0);
   transition: transform 0.35s ease;
   will-change: transform;
-  animation: breathe 6.2s ease-in-out infinite;
+  animation: breathe 6.4s ease-in-out infinite;
 }
 
 .project-row:hover .project-art img,
 .work-item:hover img,
 .case-art:hover img {
   animation-play-state: paused;
-  transform: translateY(-8px);
+  transform: translateY(-6px) scale(1.02);
 }
 
 @keyframes breathe {
-  0%, 100% { transform: translateY(0); }
-  50% { transform: translateY(-7px); }
+  0%, 100% { transform: translateY(0) scale(1); }
+  50% { transform: translateY(-5px) scale(1.012); }
 }
 
 .work-index { display: grid; gap: 0; }
