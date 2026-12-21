@@ -204,6 +204,8 @@ h1 em,
 
 .nowrap { white-space: nowrap; }
 
+h1 .nowrap { margin-right: 0.18em; }
+
 h2 { font-size: 1.45rem; }
 h3 { font-size: 1.2rem; }
 
@@ -397,15 +399,21 @@ h3 { font-size: 1.2rem; }
 .project-row:nth-child(even) .project-art { order: 1; }
 
 .project-row.featured {
-  grid-template-columns: minmax(0, 1.12fr) minmax(260px, 0.88fr);
-  padding: 28px 16px 32px;
+  grid-template-columns: minmax(0, 1fr) minmax(320px, 1.08fr);
+  padding: 36px 22px 40px;
   background: rgba(47, 95, 71, 0.045);
   box-shadow: 0 0 0 1px rgba(47, 95, 71, 0.08);
 }
 
-.project-row.featured h3 { font-size: 1.55rem; }
-.project-row.featured .proof { font-size: 1.7rem; }
-.project-row.featured .project-art { min-height: 280px; }
+.project-row.featured h3 { font-size: 1.7rem; }
+.project-row.featured .proof { font-size: 1.85rem; }
+.project-row.featured .project-art { min-height: 340px; }
+
+.project-list .project-row:not(.featured) .project-art {
+  max-width: 420px;
+  width: 100%;
+  justify-self: center;
+}
 
 .build-grid {
   display: grid;
@@ -432,7 +440,19 @@ h3 { font-size: 1.2rem; }
   box-shadow: 0 0 0 1px rgba(var(--glow), 0.28), 0 16px 36px rgba(var(--tint), 0.1);
 }
 
-.build-card .project-art { max-width: 220px; margin: 0 auto; }
+.build-card .project-art {
+  max-width: 220px;
+  height: 220px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.build-card .project-art img {
+  width: auto;
+  max-width: 200px;
+  max-height: 200px;
+}
 .build-card .proof { font-size: 1.15rem; }
 .build-card h3 { font-size: 1.15rem; }
 
@@ -519,7 +539,7 @@ h3 { font-size: 1.2rem; }
 .work-item:hover img,
 .build-card:hover .project-art img,
 .case-art:hover img {
-  animation-play-state: paused;
+  animation: none;
   transform: translateY(-6px) scale(1.02);
 }
 
@@ -551,7 +571,7 @@ h3 { font-size: 1.2rem; }
   background: rgba(47, 95, 71, 0.045);
 }
 
-.work-item.featured h2 { font-size: 1.7rem; }
+.work-item.featured h2 { font-size: 1.7rem; margin-top: 10px; }
 .work-item.featured .proof { font-size: 1.7rem; }
 
 .work-builds-wrap { padding: 48px 0 8px; }
@@ -568,7 +588,19 @@ h3 { font-size: 1.2rem; }
   padding: 16px 12px 20px;
 }
 
-.work-item.compact img { max-width: 200px; margin: 0 auto; }
+.work-item.compact > a {
+  height: 220px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.work-item.compact img {
+  width: auto;
+  max-width: 200px;
+  max-height: 200px;
+  margin: 0 auto;
+}
 .work-item.compact h2 { font-size: 1.2rem; }
 .work-item.compact .proof { font-size: 1.15rem; }
 
@@ -1083,6 +1115,8 @@ html.intro-play.is-ready .portrait-card.hero-item { transition-delay: 0.22s; }
 
   .hero { gap: 28px; padding-top: 36px; }
   .portrait-card { max-width: 280px; width: 100%; justify-self: center; }
+  .project-row.featured .project-art { min-height: 0; }
+  .project-list .project-row:not(.featured) .project-art { max-width: none; }
   .scope-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .shots.three, .shots.two { grid-template-columns: 1fr 1fr; }
 
