@@ -5,87 +5,183 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Famlay · Akhil Jagarlamudi</title>
   <meta name="description" content="The product calls behind Famlay, a social betting app for friends with IOUs only and no real money.">
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23111111'/%3E%3Ctext x='32' y='46' font-family='Helvetica,Arial,sans-serif' font-size='40' fill='%23FFFFFF' text-anchor='middle'%3EA%3C/text%3E%3C/svg%3E">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%230f172a'/%3E%3Ctext x='32' y='46' font-family='Helvetica,Arial,sans-serif' font-size='40' fill='%23FFFFFF' text-anchor='middle'%3EA%3C/text%3E%3C/svg%3E">
   <link rel="stylesheet" href="../styles.css">
 </head>
 <body>
+  <div class="read-progress" aria-hidden="true"><span></span></div>
   <a class="skip" href="#main">Skip to content</a>
   <header class="site-header">
     <div class="shell header-inner">
       <a class="brand" href="../index.html">Akhil Jagarlamudi</a>
       <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
       <nav id="site-nav" class="site-nav" aria-label="Primary">
-        <a href="../index.html">Home</a>
-        <a href="../index.html#work">Work</a>
-        <a href="../index.html#projects">Projects</a>
-        <a href="../Akhil_Jagarlamudi_Resume.pdf">Resume PDF</a>
+        <a href="../work.html">Work</a>
+        <a href="../about.html">About</a>
+        <a href="../Akhil_Jagarlamudi_Resume.pdf">Resume</a>
+        <a class="icon-link" href="https://www.linkedin.com/in/akhiljag/" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.5 9H4v11h2.5V9zM5.2 4A1.6 1.6 0 1 0 5.2 7.2 1.6 1.6 0 0 0 5.2 4zM20 20h-2.5v-5.6c0-1.8-.7-2.4-1.8-2.4-1.2 0-1.9.8-1.9 2.4V20H11.3V9H13.7v1.5c.6-.9 1.7-1.8 3.4-1.8 2.3 0 3.9 1.4 3.9 4.5V20z"/></svg></a>
+        <a class="icon-link" href="https://github.com/akhilcj01" aria-label="GitHub"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-3.2 19.5c.5.1.7-.2.7-.5v-1.7c-2.8.6-3.4-1.2-3.4-1.2-.4-1.1-1.1-1.4-1.1-1.4-.9-.6.1-.6.1-.6 1 .1 1.5 1 1.5 1 .9 1.5 2.3 1.1 2.9.8.1-.7.4-1.1.6-1.4-2.2-.3-4.6-1.1-4.6-5 0-1.1.4-2 1-2.7-.1-.3-.4-1.3.1-2.7 0 0 .8-.3 2.8 1a9.6 9.6 0 0 1 5 0c2-1.3 2.8-1 2.8-1 .5 1.4.2 2.4.1 2.7.6.7 1 1.6 1 2.7 0 3.9-2.3 4.7-4.6 5 .4.3.7.9.7 1.9v2.8c0 .3.2.6.7.5A10 10 0 0 0 12 2z"/></svg></a>
       </nav>
     </div>
   </header>
 
   <main id="main" class="shell">
     <section class="case-hero">
-      <p class="eyebrow hero-item">Case study · Solo builder</p>
-      <h1 class="hero-item">Three ways to bet with friends, in one app</h1>
-      <p class="case-meta hero-item">Famlay · IOUs only, no real money</p>
-      <p class="lede hero-item">Famlay lets friends set a line, keep a ledger, compare sportsbook odds, and ask Fam for help building a parlay.</p>
+      <p class="kicker hero-item">Case study · Famlay</p>
+      <h1 class="hero-item">Make a wager with friends without building a <em>sportsbook</em></h1>
+      <p class="lede hero-item">Famlay lets friends set a line, keep an IOU ledger, compare sportsbook odds, and ask Fam for help building a parlay.</p>
+      <div class="pill-row hero-item">
+        <a class="pill" href="https://github.com/akhilcj01/famlay">GitHub <span class="arrow" aria-hidden="true">→</span></a>
+      </div>
+      <figure class="case-art hero-item" data-tint="famlay">
+        <img src="../assets/famlay-3d.webp" width="1024" height="1024" alt="Famlay 3D logo mark">
+      </figure>
+      <div class="scope-grid reveal-stagger">
+        <article class="scope-card reveal"><span>Role</span><strong>Creator and Product Builder</strong></article>
+        <article class="scope-card reveal"><span>Scope</span><strong>Designed and built end to end</strong></article>
+        <article class="scope-card reveal"><span>Platform</span><strong>Next.js app, shown as Callit</strong></article>
+        <article class="scope-card reveal"><span>Key focus</span><strong>IOUs only, no real money</strong></article>
+      </div>
     </section>
 
-    <div class="shots three reveal">
-      <figure>
-        <button class="zoom" type="button" data-full="../assets/famlay-start-line.webp" aria-label="Enlarge Famlay home screen">
-          <img src="../assets/famlay-start-line.webp" width="780" height="1688" alt="Famlay home screen where you type or say a bet" loading="lazy">
-        </button>
-        <figcaption>Start a bet in one line</figcaption>
-      </figure>
-      <figure>
-        <button class="zoom" type="button" data-full="../assets/famlay-share.webp" aria-label="Enlarge Famlay share sheet">
-          <img src="../assets/famlay-share.webp" width="780" height="1688" alt="Famlay share sheet with odds for a pickup basketball bet between two friends" loading="lazy">
-        </button>
-        <figcaption>Odds set, ready to share</figcaption>
-      </figure>
-      <figure>
-        <button class="zoom" type="button" data-full="../assets/famlay-rivalry.webp" aria-label="Enlarge Famlay rivalry screen">
-          <img src="../assets/famlay-rivalry.webp" width="780" height="1688" alt="Famlay rivalry screen with a head to head record and open IOUs" loading="lazy">
-        </button>
-        <figcaption>Rivalry and open IOUs</figcaption>
-      </figure>
+    <div class="case-layout">
+      <aside class="case-toc" aria-label="Case study sections">
+        <p>On this page</p>
+        <ol>
+          <li><a href="#context">Context</a></li>
+          <li><a href="#problem">Problem</a></li>
+          <li><a href="#role">My role</a></li>
+          <li><a href="#found">What we found</a></li>
+          <li><a href="#built">What we built</a></li>
+          <li><a href="#decisions">Decisions</a></li>
+          <li><a href="#outcome">Outcome</a></li>
+          <li><a href="#learnings">Learnings</a></li>
+        </ol>
+      </aside>
+      <div class="case-main">
+        <section class="case-section reveal" id="context">
+          <h2>Context</h2>
+          <p>Friends already bet on games, shows, pickup basketball, and dares. The social part is easy. The record is not. Who owes whom lives in a group chat, sportsbook odds live somewhere else, and building a parlay takes more context than the chat usually has.</p>
+          <p>Famlay is a custom betting-with-friends app. It is IOUs only. The product problem was making those casual wagers fun and frictionless without importing sportsbook complexity or real money.</p>
+        </section>
+        <section class="case-section reveal" id="problem">
+          <h2>Problem</h2>
+          <p>A friendly bet dies in the details. Someone has to write the line, someone has to remember it, and later someone has to argue about what was actually agreed. Sports context sits in other apps. The fun part, calling the shot, gets buried under bookkeeping.</p>
+          <p>A real-money product would have solved a different problem and created a worse one. The job was a social ledger, not a cashier.</p>
+        </section>
+        <section class="case-section reveal" id="role">
+          <h2>My role</h2>
+          <p>I designed and built Famlay end to end. That included the product shape, the first action, the odds flow, the ledger, and the screens. I also chose the constraints: no real money, a one-line start, and three jobs in one app instead of three separate tools.</p>
+        </section>
+        <section class="case-section reveal" id="found">
+          <h2>What we found</h2>
+          <p>The friction was firsthand. Casual bets already happen. What people lack is a clean way to start one, share it, and keep score.</p>
+          <ul class="insight-list">
+            <li><strong>The first action has to be one line.</strong> If starting a bet feels like filling out a sportsbook slip, the group chat wins.</li>
+            <li><strong>The ledger is the product.</strong> The fun is the call. The lasting value is knowing who is up, who is down, and which IOU is still open.</li>
+            <li><strong>Friends want more than one kind of bet.</strong> A TV show, a video game, and a pickup game should all fit. Sports odds and parlays are extra context, not the whole app.</li>
+            <li><strong>Real money changes the product.</strong> IOUs keep the stakes social. The app never holds, moves, or processes cash.</li>
+          </ul>
+        </section>
+        <section class="case-section reveal" id="built">
+          <h2>What we built</h2>
+          <p>Famlay, shown in the app as Callit, covers three jobs in one place. You describe a bet in one line and AI sets the odds. An IOU ledger tracks who owes whom. You can compare sportsbook odds, and Fam, an AI friend who knows ball, helps build parlays with better prompts and team context.</p>
+          <div class="shots three">
+            <figure>
+              <button class="zoom" type="button" data-full="../assets/famlay-start-line.webp" aria-label="Enlarge Famlay home screen">
+                <img src="../assets/famlay-start-line.webp" width="780" height="1688" alt="Famlay home screen where you type or say a bet" loading="lazy">
+              </button>
+              <figcaption>Start a bet in one line</figcaption>
+            </figure>
+            <figure>
+              <button class="zoom" type="button" data-full="../assets/famlay-share.webp" aria-label="Enlarge Famlay share sheet">
+                <img src="../assets/famlay-share.webp" width="780" height="1688" alt="Famlay share sheet with odds for a pickup basketball bet between two friends" loading="lazy">
+              </button>
+              <figcaption>Odds set, ready to share</figcaption>
+            </figure>
+            <figure>
+              <button class="zoom" type="button" data-full="../assets/famlay-rivalry.webp" aria-label="Enlarge Famlay rivalry screen">
+                <img src="../assets/famlay-rivalry.webp" width="780" height="1688" alt="Famlay rivalry screen with a head to head record and open IOUs" loading="lazy">
+              </button>
+              <figcaption>Rivalry and open IOUs</figcaption>
+            </figure>
+          </div>
+          <p class="caption">Shown in the app as Callit.</p>
+          <div class="workflow reveal">
+            <div class="workflow-tabs" role="tablist" aria-label="Famlay workflow">
+              <button type="button" role="tab" id="fam-tab-1" aria-selected="true" aria-controls="fam-panel-1">1. Call the line</button>
+              <button type="button" role="tab" id="fam-tab-2" aria-selected="false" aria-controls="fam-panel-2">2. Share it</button>
+              <button type="button" role="tab" id="fam-tab-3" aria-selected="false" aria-controls="fam-panel-3">3. Keep score</button>
+            </div>
+            <div class="workflow-panel" role="tabpanel" id="fam-panel-1" aria-labelledby="fam-tab-1">
+              <p>Type or say the disagreement. The app sets a line so the bet can start without a spreadsheet.</p>
+            </div>
+            <div class="workflow-panel" role="tabpanel" id="fam-panel-2" aria-labelledby="fam-tab-2" hidden>
+              <p>Share a link so a friend can pick a side. The stake stays an IOU, not real money.</p>
+            </div>
+            <div class="workflow-panel" role="tabpanel" id="fam-panel-3" aria-labelledby="fam-tab-3" hidden>
+              <p>The rivalry screen keeps the head to head record and the open IOUs, so the group does not have to reconstruct the bet later.</p>
+            </div>
+          </div>
+        </section>
+        <section class="case-section reveal" id="decisions">
+          <h2>Key decisions and trade-offs</h2>
+          <div class="tradeoffs">
+            <article class="tradeoff is-open">
+              <button type="button" aria-expanded="true"><strong>Real money, or IOUs only?</strong><span class="chev" aria-hidden="true">+</span></button>
+              <div class="trade-body">
+                <div class="trade-cols">
+                  <div><p class="eyebrow">Option A</p><p>Build a real-money product with deposits, payouts, and sportsbook rules.</p></div>
+                  <div class="chosen"><p class="eyebrow">Option B, chosen</p><p>Keep every stake as an IOU between friends.</p></div>
+                </div>
+                <p>The social bet was the job. Real money would have changed the product, the risk, and the reason to open the app.</p>
+              </div>
+            </article>
+            <article class="tradeoff">
+              <button type="button" aria-expanded="false"><strong>Sports only, or bet on anything?</strong><span class="chev" aria-hidden="true">+</span></button>
+              <div class="trade-body">
+                <div class="trade-cols">
+                  <div><p class="eyebrow">Option A</p><p>Limit Famlay to sports markets and official odds.</p></div>
+                  <div class="chosen"><p class="eyebrow">Option B, chosen</p><p>Let friends bet on anything, then add sports odds and Fam as extra context.</p></div>
+                </div>
+                <p>The original bets are personal: a show, a game, a dare. Sports tools help, but they are not the whole product.</p>
+              </div>
+            </article>
+            <article class="tradeoff">
+              <button type="button" aria-expanded="false"><strong>Every sport, or basketball and football first?</strong><span class="chev" aria-hidden="true">+</span></button>
+              <div class="trade-body">
+                <div class="trade-cols">
+                  <div><p class="eyebrow">Option A</p><p>Cover every sport from day one.</p></div>
+                  <div class="chosen"><p class="eyebrow">Option B, chosen</p><p>Focus sports context on basketball and football, the two I follow most closely.</p></div>
+                </div>
+                <p>Odds and parlay help are only useful if the context is real. A narrower sports focus kept Fam sharper.</p>
+              </div>
+            </article>
+          </div>
+        </section>
+        <section class="case-section reveal" id="outcome">
+          <h2>Outcome and current state</h2>
+          <p>Famlay is a working app I built end to end. The shipped product covers the one-line start, the IOU ledger, odds comparison, and Fam in one place, with a share flow for pickup games and other bets between friends.</p>
+          <div class="pill-row">
+            <a class="pill" href="https://github.com/akhilcj01/famlay">GitHub <span class="arrow" aria-hidden="true">→</span></a>
+            <a class="pill" href="../work.html">All case studies <span class="arrow" aria-hidden="true">→</span></a>
+          </div>
+        </section>
+        <section class="case-section reveal" id="learnings">
+          <h2>Learnings</h2>
+          <div class="learn-grid">
+            <article class="learn-card"><p>A social product should start where the group already is: one sentence, then a share link.</p></article>
+            <article class="learn-card"><p>The ledger is what makes a casual bet feel real without turning it into a sportsbook.</p></article>
+            <article class="learn-card"><p>Constraints can be the product. IOUs only kept Famlay fun and out of real-money complexity.</p></article>
+          </div>
+        </section>
+      </div>
     </div>
-    <p class="caption">Shown in the app as Callit.</p>
 
-    <section class="case-section reveal">
-      <h2>Problem</h2>
-      <p>Friends already bet on games, shows, and dares, then lose track of who owes whom. Sportsbook odds sit in a different place, and building a parlay takes more context than a group chat usually has. I wanted one app that could hold the social bet and the sports context without turning it into real money gambling.</p>
-    </section>
-
-    <section class="case-section reveal">
-      <h2>Solution</h2>
-      <p>Famlay is a social betting app for friends. You describe a bet in one line, the app sets odds, and an IOU ledger tracks who owes whom. You can also see which sportsbooks have the best odds, and Fam, an AI friend who knows ball, helps build parlays with better prompts and team context.</p>
-    </section>
-
-    <section class="case-section reveal">
-      <h2>Key product decisions</h2>
-      <ul>
-        <li>Keep it IOUs only. No real money.</li>
-        <li>Focus sports on basketball and football, the two I follow most closely.</li>
-        <li>Support three jobs in one app: bet on anything with friends, compare sportsbook odds, and get parlay help from Fam.</li>
-        <li>Make the first action simple. Type or say the disagreement, then share a link so a friend can pick a side.</li>
-      </ul>
-    </section>
-
-    <section class="case-section reveal">
-      <h2>Outcome</h2>
-      <p>I built Famlay end to end. The shipped app covers the ledger, odds comparison, and Fam in one place, with a share flow for pickup games and other bets between friends.</p>
-      <p class="card-links">
-        <a href="https://github.com/akhilcj01/famlay">GitHub</a>
-        <a href="../index.html#projects">Back to projects</a>
-      </p>
-    </section>
-
-    <p class="case-nav">
-      <a class="text-link" href="fractalshare.html">Previous: Faye</a>
-      <a class="text-link" href="arrow.html">Next: Arrow</a>
-    </p>
+    <nav class="case-pager" aria-label="Case study navigation">
+      <a href="jabbi.html"><span class="dir">Previous case study</span><strong>Jabbi</strong></a>
+      <a class="next" href="arrow.html"><span class="dir">Next case study</span><strong>Arrow <span class="arrow" aria-hidden="true">→</span></strong></a>
+    </nav>
   </main>
 
   <footer class="site-footer">
@@ -94,14 +190,11 @@
       <div class="footer-links">
         <a href="mailto:akhilcj@gmail.com">Email</a>
         <a href="https://www.linkedin.com/in/akhiljag/">LinkedIn</a>
-        <a href="../Akhil_Jagarlamudi_Resume.pdf">Resume PDF</a>
+        <a href="../Akhil_Jagarlamudi_Resume.pdf">Resume</a>
       </div>
     </div>
   </footer>
-
-  <dialog class="lightbox" id="lightbox" aria-label="Enlarged screenshot">
-    <img id="lb-img" alt="">
-  </dialog>
+  <dialog class="lightbox" id="lightbox" aria-label="Enlarged screenshot"><img id="lb-img" alt=""></dialog>
   <script src="../main.js"></script>
 </body>
 </html>
