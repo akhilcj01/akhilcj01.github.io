@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Arrow · Akhil Jagarlamudi</title>
-  <meta name="description" content="Why I built Arrow, a local product finder that compares nearby stores and guides you to the shelf.">
+  <meta name="description" content="How I designed and built Arrow end to end: a local finder that compares nearby stores and guides you to the shelf.">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%230f172a'/%3E%3Ctext x='32' y='46' font-family='Helvetica,Arial,sans-serif' font-size='40' fill='%23FFFFFF' text-anchor='middle'%3EA%3C/text%3E%3C/svg%3E">
   <link rel="stylesheet" href="../styles.css">
 </head>
@@ -29,7 +29,12 @@
     <section class="case-hero">
       <p class="kicker hero-item">Case study · Arrow</p>
       <h1 class="hero-item">Find the right item, from the car to the <em>shelf</em></h1>
-      <p class="lede hero-item">Arrow compares nearby stores on price, discount, and trip time, then walks you to the item once you are inside.</p>
+      <p class="lede hero-item">After two weeks of buying a different medicine every day, the real job was clear: which nearby store has it, what the trip costs, and where it sits once you walk in. I designed and built Arrow end to end to compare stores, then guide the last stretch to the shelf.</p>
+      <div class="scan-brief hero-item">
+        <p><span>Problem</span> Search can name a product. It rarely answers which nearby store has it, what the trip costs, and where the item is inside.</p>
+        <p><span>Product call</span> Rank the total trip, not shelf price alone. Continue directions from the car to the shelf, and label every figure.</p>
+        <p><span>Outcome</span> A working local finder with voice or text search, store comparison, and directions inside the store.</p>
+      </div>
       <div class="pill-row hero-item">
         <a class="pill" href="https://github.com/akhilcj01/arrow">GitHub <span class="arrow" aria-hidden="true">→</span></a>
       </div>
@@ -38,9 +43,9 @@
       </figure>
       <div class="scope-grid reveal-stagger">
         <article class="scope-card reveal"><span>Role</span><strong>Creator and Product Builder</strong></article>
-        <article class="scope-card reveal"><span>Scope</span><strong>Designed and built end to end</strong></article>
+        <article class="scope-card reveal"><span>Owned</span><strong>Product, design, and build</strong></article>
         <article class="scope-card reveal"><span>Inputs</span><strong>Voice or text</strong></article>
-        <article class="scope-card reveal"><span>Key focus</span><strong>Live, reported, or estimated</strong></article>
+        <article class="scope-card reveal"><span>Trust</span><strong>Live, reported, or estimated</strong></article>
       </div>
     </section>
 
@@ -62,7 +67,7 @@
         <section class="case-section reveal" id="context">
           <h2>Context</h2>
           <p>Local shopping looks simple until the item is obscure. Search can tell you a product exists. It is worse at answering the actual question: which nearby store has it, what will the trip really cost, and where is it once you walk in.</p>
-          <p>Arrow is a local in-store product finder. I built it after two weeks of buying a different medicine every day and getting frustrated that I did not know which nearby store had what I needed at the best total cost.</p>
+          <p>Arrow is a local product finder for use inside the store. I built it after two weeks of buying a different medicine every day and getting frustrated that I did not know which nearby store had what I needed at the best total cost.</p>
         </section>
         <section class="case-section reveal" id="problem">
           <h2>Problem</h2>
@@ -71,7 +76,7 @@
         </section>
         <section class="case-section reveal" id="role">
           <h2>My role</h2>
-          <p>I designed and built Arrow end to end. The product came from my own failed shopping loop, so the first user was me. I owned the comparison model, the trust labels, the in-store directions, and the voice and text start.</p>
+          <p>I designed and built Arrow end to end. The product came from my own failed shopping loop, so the first user was me. I owned the comparison model, the trust labels, the directions inside the store, and the voice and text start.</p>
         </section>
         <section class="case-section reveal" id="found">
           <h2>What we found</h2>
@@ -80,12 +85,12 @@
             <li><strong>The hard question is which store, not what to buy.</strong> Once the item is known, the remaining work is the trip.</li>
             <li><strong>Total cost includes time.</strong> Price, discounts, and trip time all change which store is actually best.</li>
             <li><strong>The last stretch is inside the store.</strong> Getting to the parking lot is not the same as finding the shelf.</li>
-            <li><strong>Store data is uneven.</strong> Prices and stock are not always current, so a number without a trust label is easy to over-believe.</li>
+            <li><strong>Store data is uneven.</strong> Prices and stock are not always current, so a number without a trust label is easy to trust too much.</li>
           </ul>
         </section>
         <section class="case-section reveal" id="built">
           <h2>What we built</h2>
-          <p>Arrow takes voice or text and pulls from Kroger, Best Buy, and OpenStreetMap. It compares nearby stores by price, discounts, and trip time, then gives in-store shelf directions. Every figure is labeled live, reported, or estimated.</p>
+          <p>Arrow takes voice or text and pulls from Kroger, Best Buy, and OpenStreetMap. It compares nearby stores by price, discounts, and trip time, then gives shelf directions inside the store. Every figure is labeled live, reported, or estimated.</p>
           <div class="shots two">
             <figure>
               <button class="zoom" type="button" data-full="../assets/arrow-results.webp" aria-label="Enlarge Arrow store results">
@@ -118,7 +123,8 @@
           </div>
         </section>
         <section class="case-section reveal" id="decisions">
-          <h2>Key decisions and trade-offs</h2>
+          <h2>Key decisions and trade offs</h2>
+          <p>The product call was the finish line. Cheapest price, parking lot directions, or unlabeled numbers would have left the original trip unfinished.</p>
           <div class="tradeoffs">
             <article class="tradeoff is-open">
               <button type="button" aria-expanded="true"><strong>Cheapest price, or best total trip?</strong><span class="chev" aria-hidden="true">+</span></button>
@@ -134,7 +140,7 @@
               <button type="button" aria-expanded="false"><strong>Stop at the parking lot, or guide the aisle?</strong><span class="chev" aria-hidden="true">+</span></button>
               <div class="trade-body">
                 <div class="trade-cols">
-                  <div><p class="eyebrow">Option A</p><p>Give driving directions and leave the in-store hunt to the shopper.</p></div>
+                  <div><p class="eyebrow">Option A</p><p>Give driving directions and leave the hunt inside the store to the shopper.</p></div>
                   <div class="chosen"><p class="eyebrow">Option B, chosen</p><p>Continue the directions from the car to the shelf.</p></div>
                 </div>
                 <p>The original frustration did not end at the door. Obscure items are hard to find inside the store too.</p>
@@ -154,7 +160,7 @@
         </section>
         <section class="case-section reveal" id="outcome">
           <h2>Outcome and current state</h2>
-          <p>Arrow is a working local finder. You can search a list, see which nearby stores have the items, and follow directions from the door to the shelf, with a clear label on how much to trust each number.</p>
+          <p>Arrow is a working local finder I designed and built end to end. You can search a list, see which nearby stores have the items, and follow directions from the door to the shelf, with a clear label on how much to trust each number.</p>
           <div class="pill-row">
             <a class="pill" href="https://github.com/akhilcj01/arrow">GitHub <span class="arrow" aria-hidden="true">→</span></a>
             <a class="pill" href="../work.html">All case studies <span class="arrow" aria-hidden="true">→</span></a>
