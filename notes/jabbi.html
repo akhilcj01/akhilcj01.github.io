@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Jabbi · Akhil Jagarlamudi</title>
+  <meta name="description" content="How I build with Jabbi, a learning app that turns a high school student's own class material into 20-minute study sessions.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%230f172a'/%3E%3Ctext x='32' y='46' font-family='Helvetica,Arial,sans-serif' font-size='40' fill='%23FFFFFF' text-anchor='middle'%3EA%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+  <div class="read-progress" aria-hidden="true"><span></span></div>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="brand" href="../index.html">Akhil Jagarlamudi</a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+      <nav id="site-nav" class="site-nav" aria-label="Primary">
+        <a href="../work.html">Work</a>
+        <a href="../about.html">About</a>
+        <a href="../Akhil_Jagarlamudi_Resume.pdf">Resume</a>
+        <a class="icon-link" href="https://www.linkedin.com/in/akhiljag/" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.5 9H4v11h2.5V9zM5.2 4A1.6 1.6 0 1 0 5.2 7.2 1.6 1.6 0 0 0 5.2 4zM20 20h-2.5v-5.6c0-1.8-.7-2.4-1.8-2.4-1.2 0-1.9.8-1.9 2.4V20H11.3V9H13.7v1.5c.6-.9 1.7-1.8 3.4-1.8 2.3 0 3.9 1.4 3.9 4.5V20z"/></svg></a>
+        <a class="icon-link" href="https://github.com/akhilcj01" aria-label="GitHub"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-3.2 19.5c.5.1.7-.2.7-.5v-1.7c-2.8.6-3.4-1.2-3.4-1.2-.4-1.1-1.1-1.4-1.1-1.4-.9-.6.1-.6.1-.6 1 .1 1.5 1 1.5 1 .9 1.5 2.3 1.1 2.9.8.1-.7.4-1.1.6-1.4-2.2-.3-4.6-1.1-4.6-5 0-1.1.4-2 1-2.7-.1-.3-.4-1.3.1-2.7 0 0 .8-.3 2.8 1a9.6 9.6 0 0 1 5 0c2-1.3 2.8-1 2.8-1 .5 1.4.2 2.4.1 2.7.6.7 1 1.6 1 2.7 0 3.9-2.3 4.7-4.6 5 .4.3.7.9.7 1.9v2.8c0 .3.2.6.7.5A10 10 0 0 0 12 2z"/></svg></a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="shell">
+    <section class="case-hero">
+      <p class="kicker hero-item">Case study · Jabbi</p>
+      <h1 class="hero-item">Study from the class the student is <em>actually</em> in</h1>
+      <p class="lede hero-item">Jabbi turns a high school student's own notes, slides, and outlines into 20-minute sessions built on recall, spacing, and methods that fit how that student learns.</p>
+      <div class="pill-row hero-item">
+        <a class="pill" href="https://jabbi.app">jabbi.app <span class="arrow" aria-hidden="true">→</span></a>
+      </div>
+      <figure class="case-art hero-item" data-tint="jabbi">
+        <img src="../assets/jabbi-3d.webp" width="1152" height="864" alt="Studio 3D spaced repetition cards and notebook for Jabbi">
+      </figure>
+      <div class="scope-grid reveal-stagger">
+        <article class="scope-card reveal"><span>Role</span><strong>Product Partner and Builder</strong></article>
+        <article class="scope-card reveal"><span>Stage</span><strong>Pilot in Georgia, ages 13+</strong></article>
+        <article class="scope-card reveal"><span>Classes</span><strong>Spanish, AP Psych, AP World</strong></article>
+        <article class="scope-card reveal"><span>Access</span><strong>Free to start</strong></article>
+      </div>
+    </section>
+
+    <div class="case-layout">
+      <aside class="case-toc" aria-label="Case study sections">
+        <p>On this page</p>
+        <ol>
+          <li><a href="#context">Context</a></li>
+          <li><a href="#problem">Problem</a></li>
+          <li><a href="#role">My role</a></li>
+          <li><a href="#found">What we found</a></li>
+          <li><a href="#built">What we built</a></li>
+          <li><a href="#decisions">Decisions</a></li>
+          <li><a href="#outcome">Outcome</a></li>
+          <li><a href="#learnings">Learnings</a></li>
+        </ol>
+      </aside>
+      <div class="case-main">
+        <section class="case-section reveal" id="context">
+          <h2>Context</h2>
+          <p>High school studying often looks busy and still fails the test. Students reread notes, highlight slides, and feel ready, then cannot pull the idea back out when the question changes. The class material is specific. The study tools around it are usually generic.</p>
+          <p>Jabbi is built for that gap. It is piloting in Georgia for students 13 and older, covering Spanish, AP Psychology, and AP World History. It is free to start, with free full access for low-income students.</p>
+        </section>
+        <section class="case-section reveal" id="problem">
+          <h2>Problem</h2>
+          <p>A student can spend an evening with the right packet and still practice the wrong skill. Recognition is not recall. A familiar page is not the same as using the idea on a new question. Gaps from one unit also come back later, after confidence has already dropped.</p>
+          <p>Homework helpers make a second problem. If the tool hands over the answer, the student can finish the assignment and still not learn the method. Jabbi's constraint is the opposite: hints, not homework answers.</p>
+        </section>
+        <section class="case-section reveal" id="role">
+          <h2>My role</h2>
+          <p>I am Jabbi's Product Partner and Builder. I add features and I onboard students, including teaching them how to use the app. That second part matters. A study product only works if a student can start from their own class material and finish a session without someone translating the interface.</p>
+          <p>The work is close to the student. I am watching whether the first session makes sense, whether the methods feel usable, and whether the product stays on the learning side of the line instead of becoming an answer key.</p>
+        </section>
+        <section class="case-section reveal" id="found">
+          <h2>What we found</h2>
+          <p>The product thesis is already specific, and onboarding makes it sharper. Students do not need another pile of generic cards. They need the unit their teacher is covering, in a session short enough to finish after the rest of the day.</p>
+          <ul class="insight-list">
+            <li><strong>The source material has to be theirs.</strong> Notes, slides, and outlines from the actual class beat a generic bank that may not match the test.</li>
+            <li><strong>Twenty minutes is a real session length.</strong> It fits after practice or dinner. A long generated study guide does not.</li>
+            <li><strong>Misses have to come back.</strong> Active recall without spaced return is just a quiz. The loop is what makes the idea stick.</li>
+            <li><strong>One method will not fit every student.</strong> Jabbi uses about 20 learning methods, tailored to how each student learns and to their interests.</li>
+            <li><strong>Onboarding is part of the product.</strong> Teaching a student how to start is how the first session succeeds.</li>
+          </ul>
+        </section>
+        <section class="case-section reveal" id="built">
+          <h2>What we built</h2>
+          <p>Jabbi takes the student's class material and builds short sessions around it. The student practices pulling answers out, not rereading them. What they miss returns later. When they get stuck, the product can explain from their own class material and give a hint.</p>
+          <div class="workflow reveal">
+            <div class="workflow-tabs" role="tablist" aria-label="Jabbi recall loop">
+              <button type="button" role="tab" id="jabbi-tab-1" aria-selected="true" aria-controls="jabbi-panel-1">1. Class material</button>
+              <button type="button" role="tab" id="jabbi-tab-2" aria-selected="false" aria-controls="jabbi-panel-2">2. Session</button>
+              <button type="button" role="tab" id="jabbi-tab-3" aria-selected="false" aria-controls="jabbi-panel-3">3. Recall</button>
+              <button type="button" role="tab" id="jabbi-tab-4" aria-selected="false" aria-controls="jabbi-panel-4">4. Come back</button>
+            </div>
+            <div class="workflow-panel" role="tabpanel" id="jabbi-panel-1" aria-labelledby="jabbi-tab-1">
+              <ol class="flow-steps">
+                <li><b>1</b><div><strong>Share the unit</strong><p>The student brings notes, slides, or an outline from class.</p></div></li>
+                <li><b>2</b><div><strong>Stay inside that class</strong><p>Sessions are built from what the teacher is covering, not from a generic course.</p></div></li>
+              </ol>
+            </div>
+            <div class="workflow-panel" role="tabpanel" id="jabbi-panel-2" aria-labelledby="jabbi-tab-2" hidden>
+              <ol class="flow-steps">
+                <li><b>1</b><div><strong>Keep it to 20 minutes</strong><p>The session is short enough to finish, and specific enough to matter.</p></div></li>
+                <li><b>2</b><div><strong>Match the method</strong><p>About 20 learning methods can be tailored to how the student learns and to their interests.</p></div></li>
+              </ol>
+            </div>
+            <div class="workflow-panel" role="tabpanel" id="jabbi-panel-3" aria-labelledby="jabbi-tab-3" hidden>
+              <ol class="flow-steps">
+                <li><b>1</b><div><strong>Ask for recall</strong><p>The student has to produce the idea, not just recognize it on a page.</p></div></li>
+                <li><b>2</b><div><strong>Give a hint if needed</strong><p>Help explains. It does not hand over the homework answer.</p></div></li>
+              </ol>
+            </div>
+            <div class="workflow-panel" role="tabpanel" id="jabbi-panel-4" aria-labelledby="jabbi-tab-4" hidden>
+              <ol class="flow-steps">
+                <li><b>1</b><div><strong>Mark what did not stick</strong><p>A miss is information, not a dead end.</p></div></li>
+                <li><b>2</b><div><strong>Bring it back later</strong><p>Spaced repetition returns the idea until it is there without help.</p></div></li>
+              </ol>
+            </div>
+          </div>
+        </section>
+        <section class="case-section reveal" id="decisions">
+          <h2>Key decisions and trade-offs</h2>
+          <div class="tradeoffs">
+            <article class="tradeoff is-open">
+              <button type="button" aria-expanded="true"><strong>Generic question banks, or the student's own class material?</strong><span class="chev" aria-hidden="true">+</span></button>
+              <div class="trade-body">
+                <div class="trade-cols">
+                  <div><p class="eyebrow">Option A</p><p>Ship a large bank of standard questions for each subject.</p></div>
+                  <div class="chosen"><p class="eyebrow">Option B, chosen</p><p>Build sessions from the student's notes, slides, and outlines.</p></div>
+                </div>
+                <p>The test follows the class. A polished bank that misses the teacher's unit is the wrong kind of complete.</p>
+              </div>
+            </article>
+            <article class="tradeoff">
+              <button type="button" aria-expanded="false"><strong>Homework answers, or hints?</strong><span class="chev" aria-hidden="true">+</span></button>
+              <div class="trade-body">
+                <div class="trade-cols">
+                  <div><p class="eyebrow">Option A</p><p>Let the student paste a question and receive the finished answer.</p></div>
+                  <div class="chosen"><p class="eyebrow">Option B, chosen</p><p>Give hints and explanations, and keep the student doing the recall.</p></div>
+                </div>
+                <p>An answer can finish tonight's assignment. A hint is what leaves the student able to do the next one.</p>
+              </div>
+            </article>
+            <article class="tradeoff">
+              <button type="button" aria-expanded="false"><strong>One study method, or methods that adapt?</strong><span class="chev" aria-hidden="true">+</span></button>
+              <div class="trade-body">
+                <div class="trade-cols">
+                  <div><p class="eyebrow">Option A</p><p>Give every student the same flashcard loop.</p></div>
+                  <div class="chosen"><p class="eyebrow">Option B, chosen</p><p>Use about 20 learning methods, tailored to the student and their interests.</p></div>
+                </div>
+                <p>Students do not fail in the same way. The product has to change the explanation, not only the schedule.</p>
+              </div>
+            </article>
+          </div>
+        </section>
+        <section class="case-section reveal" id="outcome">
+          <h2>Outcome and current state</h2>
+          <p>Jabbi is piloting with high school students in Georgia, ages 13 and up. The live classes are Spanish, AP Psychology, and AP World History. Students can start for free, and low-income students can get full access for free.</p>
+          <p>My current work is hands-on: adding features, and onboarding students so they know how to turn their own class material into a session. There is no public results claim to dress up. The product is in pilot, and the case study stays at that stage.</p>
+          <div class="pill-row">
+            <a class="pill" href="https://jabbi.app">jabbi.app <span class="arrow" aria-hidden="true">→</span></a>
+            <a class="pill" href="../work.html">All case studies <span class="arrow" aria-hidden="true">→</span></a>
+          </div>
+        </section>
+        <section class="case-section reveal" id="learnings">
+          <h2>Learnings</h2>
+          <div class="learn-grid">
+            <article class="learn-card"><p>A study tool should start from the class the student is in, not from a generic idea of the subject.</p></article>
+            <article class="learn-card"><p>Hints protect learning. Answers can hide the fact that nothing stuck.</p></article>
+            <article class="learn-card"><p>Onboarding is product work. If a student cannot start the first session, the method never gets a chance.</p></article>
+          </div>
+        </section>
+      </div>
+    </div>
+
+    <nav class="case-pager" aria-label="Case study navigation">
+      <a href="exoloop.html"><span class="dir">Previous case study</span><strong>Exoloop</strong></a>
+      <a class="next" href="famlay.html"><span class="dir">Next case study</span><strong>Famlay <span class="arrow" aria-hidden="true">→</span></strong></a>
+    </nav>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell footer-inner">
+      <p>Akhil Jagarlamudi</p>
+      <div class="footer-links">
+        <a href="mailto:akhilcj@gmail.com">Email</a>
+        <a href="https://www.linkedin.com/in/akhiljag/">LinkedIn</a>
+        <a href="../Akhil_Jagarlamudi_Resume.pdf">Resume</a>
+      </div>
+    </div>
+  </footer>
+  <dialog class="lightbox" id="lightbox" aria-label="Enlarged screenshot"><img id="lb-img" alt=""></dialog>
+  <script src="../main.js"></script>
+</body>
+</html>
