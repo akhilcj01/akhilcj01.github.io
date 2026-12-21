@@ -234,43 +234,10 @@ h3 { font-size: 1.2rem; }
 
 .lede a:hover { text-decoration-color: var(--ink); }
 
-.proof-strip {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 8px 0;
-  list-style: none;
-  margin: 22px 0 0;
-  padding: 16px 0 0;
-  border-top: 1px solid var(--line);
-  color: var(--ink);
-  font-family: var(--serif);
-  font-size: 1.05rem;
-  font-style: italic;
-  letter-spacing: -0.02em;
-}
-
-.proof-strip li {
-  display: inline;
-}
-
-.proof-strip li + li::before {
-  content: "·";
-  margin: 0 12px;
-  color: var(--faint);
-  font-family: var(--sans);
-  font-style: normal;
-}
-
 .section-lead {
   margin: -8px 0 22px;
   color: var(--muted);
   max-width: 38rem;
-}
-
-.proof-sub {
-  margin: 6px 0 0;
-  color: var(--muted);
-  font-size: 0.98rem;
 }
 
 .avail {
@@ -642,6 +609,7 @@ h3 { font-size: 1.2rem; }
 }
 .about-copy a:hover { text-decoration-color: var(--ink); }
 .about-band .callout { margin: 16px 0 0; }
+.about-band .callout + .callout { margin-top: 12px; }
 .about-copy .callout .flow-line,
 .about-copy .callout .stat-row { color: var(--ink); }
 
@@ -1256,12 +1224,6 @@ html.intro-play.is-ready .portrait-card.hero-item { transition-delay: 0.22s; }
   .shell { width: min(var(--max), calc(100% - 28px)); }
   .scope-grid, .shots.three { grid-template-columns: 1fr; }
   h1 { font-size: 2.1rem; }
-  .proof-strip {
-    flex-direction: column;
-    align-items: flex-start;
-    gap: 6px;
-  }
-  .proof-strip li + li::before { display: none; }
 }
 
 @media (prefers-reduced-motion: reduce) {
